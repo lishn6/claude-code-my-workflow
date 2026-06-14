@@ -68,6 +68,14 @@ Then inside Claude:
 
 If both succeed, delete `Slides/HelloWorld.tex` and `Quarto/HelloWorld.qmd` and start on your real work.
 
+### Using With Codex
+
+This repository can also be used from Codex as an academic workflow template.
+Codex does not automatically load Claude Code slash commands, agents, hooks, or
+permission settings, so use the Claude assets as workflow references instead:
+start with [`AGENTS.md`](AGENTS.md), then read [`CODEX.md`](CODEX.md) for the
+Codex-specific operating pattern and prompt examples.
+
 ---
 
 ## How It Works
